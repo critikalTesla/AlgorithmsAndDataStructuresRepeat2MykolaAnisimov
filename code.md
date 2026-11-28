@@ -172,12 +172,3 @@ int main() {
     return 0;
 }
 ```
-
-## Build and run
-
-Use a C++17 compiler such as `g++`. Save one of the examples as `main.cpp`, then run:
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o treemap
-./treemap
-```
