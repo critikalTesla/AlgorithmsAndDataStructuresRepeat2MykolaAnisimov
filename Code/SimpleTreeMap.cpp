@@ -70,7 +70,7 @@ public:
 
     void insert(int key, const string& value) {
         root = insert(root, key, value);
-    }
+    } 
 
     void print() const {
         printInOrder(root);

@@ -34,8 +34,7 @@
               "RelativeToolTip": "CppProperties.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-29T00:30:19.28Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T00:30:19.28Z"
             },
             {
               "$type": "Document",
@@ -47,18 +46,17 @@
               "RelativeToolTip": ".vs\\tasks.vs.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-29T00:30:04.328Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T00:30:04.328Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "SimpleTreeMap.cpp",
-              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp",
-              "RelativeDocumentMoniker": "Code\\SimpleTreeMap.cpp",
-              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp",
-              "RelativeToolTip": "Code\\SimpleTreeMap.cpp",
-              "ViewState": "AgIAACMAAAAAAAAAAAAQwEgAAAAFAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\SimpleTreeMap.cpp",
+              "RelativeDocumentMoniker": "code\\SimpleTreeMap.cpp",
+              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\SimpleTreeMap.cpp",
+              "RelativeToolTip": "code\\SimpleTreeMap.cpp",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwDIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-27T20:30:17.425Z",
               "EditorCaption": ""

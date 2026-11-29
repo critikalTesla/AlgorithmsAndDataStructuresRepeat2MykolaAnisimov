@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0A85A7D2-259A-4A79-A24D-470E4D17480D}|ConsoleApplication1.vcxproj|C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\Example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0A85A7D2-259A-4A79-A24D-470E4D17480D}|ConsoleApplication1.vcxproj|solutionrelative:Example.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0A85A7D2-259A-4A79-A24D-470E4D17480D}|ConsoleApplication1.vcxproj|C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{0A85A7D2-259A-4A79-A24D-470E4D17480D}|ConsoleApplication1.vcxproj|solutionrelative:SimpleTreeMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Example.cpp",
+              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\Example.cpp",
+              "RelativeDocumentMoniker": "Example.cpp",
+              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\Example.cpp",
+              "RelativeToolTip": "Example.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T01:03:24.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "SimpleTreeMap.cpp",
               "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\code\\SimpleTreeMap.cpp",
               "RelativeDocumentMoniker": "SimpleTreeMap.cpp",

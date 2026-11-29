@@ -18,5 +18,8 @@
     <ClCompile Include="..\..\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\Code\SimpleTreeMap.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Example.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
