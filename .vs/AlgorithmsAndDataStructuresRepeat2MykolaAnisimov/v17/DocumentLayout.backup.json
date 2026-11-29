@@ -1,12 +1,71 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Code\\SimpleTreeMap.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\CppProperties.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CppProperties.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CppProperties.json",
+              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\CppProperties.json",
+              "RelativeDocumentMoniker": "CppProperties.json",
+              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\CppProperties.json",
+              "RelativeToolTip": "CppProperties.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T00:30:19.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tasks.vs.json",
+              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\.vs\\tasks.vs.json",
+              "RelativeDocumentMoniker": ".vs\\tasks.vs.json",
+              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\.vs\\tasks.vs.json",
+              "RelativeToolTip": ".vs\\tasks.vs.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T00:30:04.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimpleTreeMap.cpp",
+              "DocumentMoniker": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp",
+              "RelativeDocumentMoniker": "Code\\SimpleTreeMap.cpp",
+              "ToolTip": "C:\\Critikal Land\\University\\C\u002B\u002B\\AlgorithmsAndDataStructuresRepeat2MykolaAnisimov\\Code\\SimpleTreeMap.cpp",
+              "RelativeToolTip": "Code\\SimpleTreeMap.cpp",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T20:30:17.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
